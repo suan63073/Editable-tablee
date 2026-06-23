@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Editable Table</title>
+  <style>
+    body {
+      font-family: Arial;
+      padding: 30px;
+    }
+    table {
+      border-collapse: collapse;
+      width: 70%;
+    }
+    th, td {
+      border: 1px solid #333;
+      padding: 12px;
+      text-align: center;
+    }
+    th {
+      background-color: #f0f0f0;
+    }
+    td {
+      background-color: #fafafa;
+      cursor: text;
+    }
+    td:focus {
+      outline: 2px solid #4CAF50;
+      background-color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+<h2>Editable Table (Read & Write)</h2>
+
+<table id="editableTable">
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Country</th>
+      <th>Age</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td contenteditable="true">Ankita</td>
+      <td contenteditable="true">India</td>
+      <td contenteditable="true">25</td>
+    </tr>
+    <tr>
+      <td contenteditable="true">John</td>
+      <td contenteditable="true">USA</td>
+      <td contenteditable="true">30</td>
+    </tr>
+    <tr>
+      <td contenteditable="true">Anna</td>
+      <td contenteditable="true">Germany</td>
+      <td contenteditable="true">28</td>
+    </tr>
+  </tbody>
+</table>
+
+</body>
+</html>
